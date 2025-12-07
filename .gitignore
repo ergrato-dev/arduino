@@ -1,0 +1,73 @@
+# Compiled Object files
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.eep
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Arduino IDE
+.arduino/
+.arduino15/
+build/
+*.build/
+
+# Arduino CLI
+.cli-config.yml
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+*#
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.log

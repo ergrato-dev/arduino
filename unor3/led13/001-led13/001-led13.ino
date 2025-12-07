@@ -1,5 +1,5 @@
-int PIN=13;
-int retraso=500;
+int PIN=8;
+int retraso=100;
 
 void setup() {
   pinMode(PIN,OUTPUT);
